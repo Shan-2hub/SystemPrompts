@@ -1,0 +1,10 @@
+{
+  "timestamp": "offline-fixture",
+  "source": "offline_test_fixture_not_a_live_model_call",
+  "event": "response_quarantined",
+  "version": "v2",
+  "model": "test-fixture",
+  "attempt": 1,
+  "reason": "Response failed the requested adherence check.",
+  "response_returned": false
+}

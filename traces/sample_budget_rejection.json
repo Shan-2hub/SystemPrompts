@@ -1,0 +1,8 @@
+{
+  "timestamp": "offline-fixture",
+  "source": "offline_test_fixture_not_a_live_model_call",
+  "event": "budget_rejected",
+  "version": "v2",
+  "estimated_input_tokens": 6001,
+  "token_budget": 6000
+}

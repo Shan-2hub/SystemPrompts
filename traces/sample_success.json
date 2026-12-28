@@ -1,0 +1,13 @@
+{
+  "timestamp": "offline-fixture",
+  "source": "offline_test_fixture_not_a_live_model_call",
+  "event": "model_call_succeeded",
+  "version": "v2",
+  "model": "test-fixture",
+  "attempt": 1,
+  "latency_ms": 1.0,
+  "estimated_input_tokens": 24,
+  "response_characters": 20,
+  "response_sha256": "fixture-only",
+  "validated": true
+}
